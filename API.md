@@ -42,3 +42,23 @@ It must be a positive integer or else it will throw an error.
 If no page is found corresponding to the identifier or `animationClasses` isn't defined it will throw an error.
 
 If an animation is running or the new page is the same as the previous page it will do nothing.
+
+## `selectPrevious()`
+
+Makes a transition to the page which is the previous sibling of the currently selected page.
+
+If the current page is undefined or is the first children the last children will be selected.
+
+An error will be thrown if there are no children or if `animationClasses` isn't defined.
+
+If an animation is running or the new page is the same as the previous page it will do nothing.
+
+## `selectNext()`
+
+Makes a transition to the page which is the next sibling of the currently selected page.
+
+If the current page is undefined or is the last children the first children will be selected.
+
+An error will be thrown if there are no children or if `animationClasses` isn't defined.
+
+If an animation is running or the new page is the same as the previous page it will do nothing.
