@@ -1,4 +1,4 @@
-This guide will try to go step y step on how to use `helium-animated-pages` in [`pwa-starter-kit`](https://github.com/Polymer/pwa-starter-kit).
+This guide will try to go step by step on how to use `helium-animated-pages` in [`pwa-starter-kit`](https://github.com/Polymer/pwa-starter-kit).
 
 First you need to install `helium-animated-pages`: `npm i --save helium-animated-pages`
 
