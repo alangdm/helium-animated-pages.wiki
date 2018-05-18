@@ -1,3 +1,12 @@
+# Table of Contents
+- [Properties](#properties)
+  - [animationClasses](#animationclasses)
+  - [attrForSelected](#attrforselected)
+- [Methods](#methods)
+  - [select(next)](#selectnext-string--number)
+  - [selectPrevious()](#selectprevious)
+  - [selectNext()](#selectnext)
+
 # Properties
 
 ## `animationClasses`
@@ -29,7 +38,7 @@ _(type: string, optional)_
 If set, it will be the name of the attribute used to identify different pages added inside the instance of `helium-animated-pages` (otherwise a the index of the children page will be used).
 Any page without this attribute will be ignored and if two pages are found with the same value for the attribute only the first one will be selectable.
 
-# Functions
+# Methods
 
 ## `select(next: string | number)`
 
