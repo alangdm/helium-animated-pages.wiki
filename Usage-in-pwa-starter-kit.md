@@ -31,7 +31,7 @@ _render({appTitle, _page, _drawerOpened, _snackbarOpened, _offline, _animationCl
 
   <!-- Main content -->
   <!-- we change the main tag for our animated-pages -->
-  <helium-animated-pages id="main" attrForSelected="name"
+  <helium-animated-pages selected="${_page}" attrForSelected="name"
     animationClasses="${_animationClasses}"> 
     <!-- setting the animationClasses is important -->
     <!-- The attribute doesn't have to be name, it can be what you want -->
@@ -68,20 +68,4 @@ constructor() {
   };
 }
 ```
-- And finally add a page selection when the `_page` property changes
-
-```javascript
-_didRender(properties, changeList) {
-  if ('_page' in changeList) {
-    const pageTitle = properties.appTitle + ' - ' + changeList._page;
-    updateMetadata({
-        title: pageTitle,
-        description: pageTitle
-    });
-    // this here
-    this.shadowRoot.querySelector('#main').select(changedProps._page);
-  }
-}
-```
-
 And that's it, you got `helium-animated-pages` working on your pwa!
