@@ -2,6 +2,8 @@
 - [Properties](#properties)
   - [animationClasses](#animationclasses)
   - [attrForSelected](#attrforselected)
+  - [selected](#selected)
+  - [isAnimating](#isanimating)
 - [Methods](#methods)
   - [select(next)](#selectnext-string--number)
   - [selectPrevious()](#selectprevious)
@@ -37,6 +39,18 @@ _(type: string, optional)_
 
 If set, it will be the name of the attribute used to identify different pages added inside the instance of `helium-animated-pages` (otherwise a the index of the children page will be used).
 Any page without this attribute will be ignored and if two pages are found with the same value for the attribute only the first one will be selectable.
+
+## `selected`
+_(type: string | number)_
+
+Modifying this property achieves the same results as invoking the [`select(next)`](#selectnext-string--number) method.
+
+Just be warned, if you use this property with a downwards only binding and also try to use any of the selection methods you might get state inconsistencies.
+
+## `isAnimating`
+_(type: boolean, readonly)_
+
+This property will get the state of the animation, whether it's currently in the middle of an animation or not.
 
 # Methods
 
