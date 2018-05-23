@@ -4,6 +4,7 @@
   - [attrForSelected](#attrforselected)
   - [selected](#selected)
   - [isAnimating](#isanimating)
+  - [selectedItem](#selecteditem)
 - [Methods](#methods)
   - [select(next)](#selectnext-string--number)
   - [selectPrevious()](#selectprevious)
