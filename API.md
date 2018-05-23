@@ -52,6 +52,11 @@ _(type: boolean, readonly)_
 
 This property will get the state of the animation, whether it's currently in the middle of an animation or not.
 
+## `selectedItem`
+_(type: Element, readonly)_
+
+The currently selected item's DOM node.
+
 # Methods
 
 ## `select(next: string | number)`
