@@ -8,10 +8,10 @@ Then you should make the following changes to `my-app.js`:
 ```javascript
 import 'helium-animated-pages/helium-animated-pages.js';
 ```
-- Modify the `_render` method:
+- Modify the `render` method:
 ```javascript
 // adding _animationClasses here is important
-_render({appTitle, _page, _drawerOpened, _snackbarOpened, _offline, _animationClasses}) {
+render() {
   return html`
   <!-- Add your animation css classes -->
   <!-- either directly -->
@@ -31,8 +31,8 @@ _render({appTitle, _page, _drawerOpened, _snackbarOpened, _offline, _animationCl
 
   <!-- Main content -->
   <!-- we change the main tag for our animated-pages -->
-  <helium-animated-pages selected="${_page}" attrForSelected="name"
-    animationClasses="${_animationClasses}"> 
+  <helium-animated-pages selected="${this._page}" attrForSelected="name"
+    .animationClasses="${this._animationClasses}"> 
     <!-- setting the animationClasses is important -->
     <!-- The attribute doesn't have to be name, it can be what you want -->
     <my-view1 class="page" name="view1"></my-view1>
@@ -49,12 +49,12 @@ _render({appTitle, _page, _drawerOpened, _snackbarOpened, _offline, _animationCl
 ```javascript
 static get properties(){
   return {
-    appTitle: String,
-    _page: String,
-    _drawerOpened: Boolean,
-    _snackbarOpened: Boolean,
-    _offline: Boolean,
-    _animationClasses: Object // here it is
+    appTitle: { type: String },
+    _page: { type: String },
+    _drawerOpened: { type: Boolean },
+    _snackbarOpened: { type: Boolean },
+    _offline: { type: Boolean },
+    _animationClasses: { type: Object } // here it is
   };
 }
 constructor() {
