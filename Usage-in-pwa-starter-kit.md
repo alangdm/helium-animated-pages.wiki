@@ -13,20 +13,6 @@ import 'helium-animated-pages/helium-animated-pages.js';
 // adding _animationClasses here is important
 render() {
   return html`
-  <!-- Add your animation css classes -->
-  <!-- either directly -->
-  <style>
-    .page-fadeIn {
-      animation: fadeIn .7s ease both;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0.3; }
-      to { }
-    }
-  </style>
-  <!-- or imported from another file -->
-  ${FadeOut}
-
   <!-- other code -->
 
   <!-- Main content -->
@@ -57,6 +43,25 @@ static get properties(){
     _animationClasses: { type: Object } // here it is
   };
 }
+
+static get styles() {
+  return [
+    css`
+      /*this would be the components usual css*/
+      /*you could add your animation classes here*/
+      .page-fadeIn {
+        animation: fadeIn .7s ease both;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0.3; }
+        to { }
+      }
+    `,
+    FadeOut,
+  ];
+  // or add imported css animations to your styles array like above
+}
+
 constructor() {
   super();
   setPassiveTouchGestures(true);
