@@ -1,1 +1,0 @@
-This page has been deprecated in favor of maintaining the [docs together with the demo](https://helium-animated-pages.glitch.me/demo/).
